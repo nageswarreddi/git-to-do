@@ -1,0 +1,38 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-width: 100vh;
+    transition: 0.3s;
+}
+
+header {
+    color:white;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+
+}
+
+.list-group-item{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.list-group-item:hover{
+    transform: scale(1.02);
+
+}
+.completed{
+    text-decoration: line-through;
+    background-color: #d4edda !important;
+}
+.dark-mode .card {
+    background-color: #2c2c3e;
+    color: white;
+}
+
+

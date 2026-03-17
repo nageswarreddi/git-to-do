@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart To-DO Dashboard</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Dashboard</h1>
+</header> 
+<main class="container d-flex justify-content-center align-items-center">
+    <div class="row w-100">
+        <div class="col-md-6 mx-auto">
+            <div class="card p-4">
+
+
+                <section>
+                    <div class="input-group mb-3">
+                        <input type="text" id="taskInput" class="form-control" placeholder="Enter Your task">
+                        <button class="btn btn-primary" id="addTaskBtn">Add task</button>
+
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <div>
+                            <button class="btn btn-sm btn-outline-secondary filter-btn" data-filter="all">All</button>
+                            <button class="btn btn-sm btn-outline-success filter-btn" data-filter="completed">Completed</button>
+                            <button class="btn btn-sm btn-outline-warning filter-btn" data-fiter="pending">Pending</button>
+                        </div>
+                    </div>
+                    <button class="btn btn-sm btn-dark" id="darkModeToggle">Dark Mode</button>
+
+                    <p>Total: <span id="totalCount">0</span>| completed: <span id="completedCount">0</span> | pending: <span id="pendingcount">0</span></p>
+
+                    <ul class="list-group" id="taskList"></ul>
+                    <p id="noTaskMsg" class="text-center mt-2">No tasks available</p>
+                </section>
+            </div>
+        </div>
+
+    </div>
+
+</main> 
+<footer class="text-center text-black mt-4" >
+    @ 2026 Smart Dashboard
+</footer>
+<script src="main.js"></script>
+</body>
+
+
+</html>
